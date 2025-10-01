@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cases Units Counter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 5px;
+    }
+    h4 {
+      text-align: center;
+      margin-top: 0;
+      font-weight: normal;
+      color: #555;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 20px;
+      background: #fff;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background: #eee;
+    }
+    input[type="number"] {
+      width: 70px;
+      padding: 5px;
+      text-align: center;
+    }
+    #totals {
+      font-weight: bold;
+      padding: 15px;
+      background: #e6ffe6;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      width: 60%;
+      margin: 20px auto;
+    }
+    button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px 20px;
+      font-size: 14px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Cases Units Counter</h1>
+  <h4>Prepared by: <b>Moazzam Shafqat Ali</b></h4>
+
+  <form id="caseForm">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Contested Units</th>
+          <th>Uncontested Units</th>
+          <th>No. of Contested Cases (Disposed)</th>
+          <th>No. of Uncontested Cases (Disposed)</th>
+          <th>Current Pendency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Murder Cases</td>
+          <td data-c="6">6</td>
+          <td data-u="3">3</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Anti Rape Cases</td>
+          <td data-c="3">3</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>GBV Cases</td>
+          <td data-c="3">3</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Offence Relating to Electricity</td>
+          <td data-c="2">2</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Narcotics Cases</td>
+          <td data-c="3">3</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Bail Applications</td>
+          <td data-c="0.5">0.5</td>
+          <td data-u="0.25">0.25</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Habeas Corpus Cases</td>
+          <td data-c="0.5">0.5</td>
+          <td data-u="0.5">0.5</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Registration of Cases</td>
+          <td data-c="0.5">0.5</td>
+          <td data-u="0.5">0.5</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Harassment</td>
+          <td data-c="0.5">0.5</td>
+          <td data-u="0.5">0.5</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Civil Appeals Against Judgment</td>
+          <td data-c="3">3</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Civil Appeals Against Order</td>
+          <td data-c="2">2</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Family Appeals</td>
+          <td data-c="2">2</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Rent Appeals</td>
+          <td data-c="2">2</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Civil Revisions</td>
+          <td data-c="2">2</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Original Suits</td>
+          <td data-c="3">3</td>
+          <td data-u="1">1</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Execution Petitions</td>
+          <td data-c="0.25">0.25</td>
+          <td data-u="0.25">0.25</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Superdari</td>
+          <td data-c="0.25">0.25</td>
+          <td data-u="0.25">0.25</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Civil Misc.</td>
+          <td data-c="0.25">0.25</td>
+          <td data-u="0.25">0.25</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+        <tr>
+          <td>Criminal Misc.</td>
+          <td data-c="0.25">0.25</td>
+          <td data-u="0.25">0.25</td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+          <td><input type="number" min="0" value="0"></td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+
+  <button onclick="calculate()">Calculate Totals</button>
+
+  <div id="totals">
+    <h3>Disposal Totals</h3>
+    Contested Units: <span id="contestedTotal">0</span><br>
+    Uncontested Units: <span id="uncontestedTotal">0</span><br>
+    Disposal Grand Total: <span id="disposalGrandTotal">0</span>
+    <hr>
+    <h3>Current Pendency Totals</h3>
+    Current Pendency Units: <span id="pendencyTotal">0</span>
+  </div>
+
+  <script>
+    function calculate() {
+      let contestedSum = 0;
+      let uncontestedSum = 0;
+      let pendencySum = 0;
+
+      const rows = document.querySelectorAll("tbody tr");
+
+      rows.forEach(row => {
+        const contestedValue = parseFloat(row.querySelector("td[data-c]").getAttribute("data-c"));
+        const uncontestedValue = parseFloat(row.querySelector("td[data-u]").getAttribute("data-u"));
+
+        const contestedCases = parseInt(row.querySelectorAll("input")[0].value) || 0;
+        const uncontestedCases = parseInt(row.querySelectorAll("input")[1].value) || 0;
+        const pendencyCases = parseInt(row.querySelectorAll("input")[2].value) || 0;
+
+        contestedSum += contestedValue * contestedCases;
+        uncontestedSum += uncontestedValue * uncontestedCases;
+
+        // Pendency calculated using contested units
+        pendencySum += contestedValue * pendencyCases;
+      });
+
+      const disposalGrand = contestedSum + uncontestedSum;
+
+      document.getElementById("contestedTotal").innerText = contestedSum;
+      document.getElementById("uncontestedTotal").innerText = uncontestedSum;
+      document.getElementById("disposalGrandTotal").innerText = disposalGrand;
+      document.getElementById("pendencyTotal").innerText = pendencySum;
+    }
+  </script>
+
+</body>
+</html>
